@@ -1,0 +1,38 @@
+<annotation>
+	<folder>Analog-Gauge-Reader-main</folder>
+	<filename>cropped_output.jpg</filename>
+	<path>C:\camera gauge\Analog-Gauge-Reader-main\Analog-Gauge-Reader-main\cropped_output.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>147</width>
+		<height>151</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>gauge</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>10</xmin>
+			<ymin>11</ymin>
+			<xmax>138</xmax>
+			<ymax>139</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>needle</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>60</xmin>
+			<ymin>29</ymin>
+			<xmax>92</xmax>
+			<ymax>89</ymax>
+		</bndbox>
+	</object>
+</annotation>
